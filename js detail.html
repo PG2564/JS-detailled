@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>js detail</title> 
+</head>
+<body>
+    <h1 id="result"></h1>
+    <h1 id="result2"></h1>
+    <h1 id="result3"></h1>
+    <script>
+    var text ="I like to play games"
+
+    var position =text.search("games")
+    document.getElementById("result").innerHTML=position
+
+var change= text .replace("like","hate")
+    document.getElementById("result2").innerHTML = change
+
+    var x=10
+    var y=20
+     var newx = String(x)
+     var newy=String(y)
+
+     document.getElementById("result3").innerHTML = newx+newy
+    </script>
+</body>
+</html>
